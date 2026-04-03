@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+
+tmp_doc_images/
+data/raw/balanced_chunks/
+
+artifacts/presentation/slide_exports*/
+artifacts/presentation/*archive*.pptx
+artifacts/presentation/*backup*.pptx
